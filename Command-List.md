@@ -17,4 +17,4 @@ Commands for adding and removing characters you prefer playing, a.k.a. "mains".
 Commands for displaying information about the currently active tournament.
 |Command|Description|
 |---|---|
-|`s!tournament`<br>`s!tournament info`<br>`s!tourney`<br>`s!tourney info`<br>`s!t`<br>`s!t info`|Displays information about the current tournament.|
+|`s!tournament`<br>`s!tournament info`<br>`s!tourney`<br>`s!tourney info`|Displays information about the current tournament.|
